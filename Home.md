@@ -1,3 +1,3 @@
 Welcome to the metanorma.com wiki!
 
-* See [[Project-documentation-structure]]
+* See [[Project documentation structure]]
