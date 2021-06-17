@@ -11,8 +11,11 @@ interface FlavorSpec {
     flavor: string // E.g., "standoc"
     version: string // E.g., "v3.4.5"
   }
-  document_attributes: { [attributeIdentifier: string]: DocumentAttribute }
+  document_attributes: {
+    [attributeIdentifier: string]: DocumentAttribute
+  }
 }
+
 interface DocumentAttribute {
   tags: string[]
   title: string // Cannot contain markup.
