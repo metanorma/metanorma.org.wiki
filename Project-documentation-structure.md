@@ -107,6 +107,7 @@ Due to the different requirements in terms of versioning and target audience, th
 
 ## Related links
 * [[Flavor repository link list]]
+* Documentation [[Style Guide]]
 * Documentation [[Templates]]
 
 
