@@ -22,7 +22,7 @@ In general, there are four types of documentation on metanorma.org, see [[Projec
 To increase consistency and predictability, the content types are standardized further, using content models. This helps readers scan the text and find what they need, quickly.
 
 ### Tutorials
-WORK IN PROGESS
+WORK IN PROGRESS
 
 ### How-to Guides
 How-to guides consist of the following elements:
@@ -30,7 +30,9 @@ How-to guides consist of the following elements:
 2. Introductory paragraph/sentence stating why and what the user will do
 3. Prerequisite (optional)
 4. Steps 
-* Intermediate results (optional)
+
+    Intermediate results (optional)
+
 5. Example (optional)
 6. End result 
 7. Related links (optional)
@@ -42,6 +44,7 @@ Template: [[How to guide template]]
 
 ### Explanations
 WORK IN PROGESS
+Template: [[Explanation template]]
 
 ### Reference documentation
 WORK IN PROGESS
