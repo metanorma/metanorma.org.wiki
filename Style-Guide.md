@@ -36,6 +36,7 @@ How-to guides consist of the following elements:
 7. Related links (optional)
 
 Example document: [How to add diagrams](https://github.com/metanorma/metanorma.org/blob/master/author/topics/document-format/diagrams.adoc)
+
 Template: [[How to guide template]]
 
 ### Explanations
