@@ -29,11 +29,8 @@ interface DocumentAttribute {
   // Should we, instead of “required”, just look if there’s a default value
   // and if not consider the attribute “required”? Is that how it works
   // across flavors?
+  // Tina: "required" describes if the attribute is needed to create a well-formed document.
   required: boolean
-
-  // Should be pure AsciiDoc.
-  // Will be rendered as is inside an example block.
-  example?: string
 
   // Not sure about this. It’s useful, but it can be auto-inferred.
   // The problems with auto inference, however:
@@ -46,6 +43,13 @@ interface DocumentAttribute {
   // 2. Auto inference can be triggered by minor clarifications,
   // so it might say “changed in version X” even though a typo was fixed.
   added_in_version: string
+
+  // Should be pure AsciiDoc.
+  // Will be rendered as is inside an example block.
+  example?: string
+
+  //more information is used to provide related links, such as a blog article that discusses background info
+  more_information?: string
 }
 ```
 
