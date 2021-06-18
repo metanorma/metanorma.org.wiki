@@ -1,3 +1,4 @@
+```
 ---
 title: How to do xyz
 description: Tell the reader why the feature is useful and what they will do
@@ -25,3 +26,4 @@ Write a sentence about the results
 
 === Related links
 * Visit the www.related-thing.com[related thing documentation] to learn more about related thing. 
+```
