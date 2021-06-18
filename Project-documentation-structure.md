@@ -94,6 +94,8 @@ The content types tutorials, how-to guides, and explanation are edited in AsciiD
 
 Since reference documentation needs to adhere to a strict structure, it is edited in YAML. Using a Ruby script, the YAML file gets compiled into the desired output. This allows for more flexible reuse, since AsciiDoc and Liquid only provide cumbersome mechanisms for reuse.  
 
+For further information on editing content, have a look at the [[Style Guide]].
+
 ## Content structure: Where to store content?
 
 Due to the different requirements in terms of versioning and target audience, the docs is stored in two places:
