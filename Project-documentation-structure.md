@@ -1,3 +1,4 @@
+## Types of content
 Following the Diataxis method, the docs content is divided into these four content types:
 
 <table>
@@ -87,12 +88,24 @@ Following the Diataxis method, the docs content is divided into these four conte
   </tr>
 </table>
 
-1. **Tutorials**: Step-by-step guides. Should cover just enough to be useful to a beginner, and offer links to more extensive docs.
-2. **Topics**: Particular aspects of using the software described in moderate detail. This should cover wider scope, and link to references wherever necessary.
-3. **References**: Exhaustive lists & descriptions. These should link to appropriate topics, but probably not tutorials.
+## Editing Content
 
-These are listed somewhat in order of increasing user proficiency, but that is not absolute and user at any stage may be interested in any of the three.
+The content types tutorials, how-to guides, and explanation are edited in AsciiDoc. However, AsciiDoc makes it hard to reuse content efficiently, so it might make sense to switch to DITA or another structured writing approach in the future. 
 
-This structure also applies to individual Metanorma flavors. If a flavor has comparatively little documentation it may bundle all of those in one page, but conceptual separation should be kept in mind.
+Since reference documentation needs to adhere to a strict structure, it is edited in YAML. Using a Ruby script, the YAML file gets compiled into the desired output. This allows for more flexible reuse, since AsciiDoc and Liquid only provide cumbersome mechanisms for reuse.  
+
+## Content structure: Where to store content?
+
+Due to the different requirements in terms of versioning and target audience, the docs is stored in two places:
+* Tutorials, how-to guides, and explanation are stored in the [Metanorma.org repository](https://github.com/metanorma/metanorma.org). These types of topics should be created by a technical writer.
+* The reference docs are stored in the respective flavor repository for the following reasons:
+** Authoring workflow: The developer that makes changes to the flavor needs to update the reference document before releasing a new version. This also leads to version-specific documentation and makes it easier to distinguish which version supports which features. 
+** Forking: If someone forks a flavor repository, they have the reference documentation on their local machine. This simplifies looking things up & ensures offline-access. 
+
+
+## Related links
+* [[Flavor repository link list]]
+* Documentation [[Templates]]
+
 
 
