@@ -1,3 +1,4 @@
+```
 ---
 title:  Title
 description: Short summary of the article.
@@ -21,3 +22,4 @@ Anything else that needs to be explained...
 === Related links
 * Visit the www.related-thing.com[related thing documentation] to learn more about related thing. 
 
+```
