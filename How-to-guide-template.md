@@ -13,7 +13,8 @@ NOTE: Optional note, if there’s something important that needs special highlig
 To do x, follow these steps:
 . Step 1
 . Step 2
-.. Step 2a or Intermediate result
++
+Intermediate result (optional)
 . Step 3
 
 Example:
