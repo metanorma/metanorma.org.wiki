@@ -15,6 +15,12 @@ To do x, follow these steps:
 .. Step 2a or Intermediate result
 . Step 3
 
+Example:
+[source,asciidoc]
+--
+Enter your sourcecode here, if needed.
+--
+
 Write a sentence about the results
 
 === Related links
