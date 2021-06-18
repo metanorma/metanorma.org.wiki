@@ -30,10 +30,13 @@ How-to guides consist of the following elements:
 2. Introductory paragraph/sentence stating why and what the user will do
 3. Prerequisite (optional)
 4. Steps
-5. Intermediate results (optional)
+4.1 Intermediate results (optional)
+5. Example (optional)
 6. End result 
 7. Related links (optional)
 
+Example document: [How to add diagrams](https://github.com/metanorma/metanorma.org/blob/master/author/topics/document-format/diagrams.adoc)
+Template: [[How to guide template]]
 
 ### Explanations
 WORK IN PROGESS
