@@ -98,11 +98,12 @@ For further information on editing content, have a look at the [[Style Guide]].
 
 ## Content structure: Where to store content?
 
-Due to the different requirements in terms of versioning and target audience, the docs is stored in two places:
+Due to the different requirements in terms of versioning and target audience, the docs are stored in two places:
+
 * Tutorials, how-to guides, and explanation are stored in the [Metanorma.org repository](https://github.com/metanorma/metanorma.org). These types of topics should be created by a technical writer.
 * The reference docs are stored in the respective flavor repository for the following reasons:
-** Authoring workflow: The developer that makes changes to the flavor needs to update the reference document before releasing a new version. This also leads to version-specific documentation and makes it easier to distinguish which version supports which features. 
-** Forking: If someone forks a flavor repository, they have the reference documentation on their local machine. This simplifies looking things up & ensures offline-access. 
+    * Authoring workflow: The developer that makes changes to the flavor needs to update the reference document before releasing a new version. This also leads to version-specific documentation and makes it easier to distinguish which version supports which features. 
+    * Forking: If someone forks a flavor repository, they have the reference documentation on their local machine. This simplifies looking things up & ensures offline-access. 
 
 
 ## Related links
